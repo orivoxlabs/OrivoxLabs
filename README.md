@@ -1,16 +1,37 @@
-## Hi there 👋
+# 👋 Welcome to Orivox Labs
 
-<!--
-**orivoxlabs/OrivoxLabs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Building software that solves real-world problems.**
 
-Here are some ideas to get you started:
+Orivox Labs is an independent software studio focused on creating high-quality digital products that are simple, useful, and scalable.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 What We Build
+
+* 📱 Mobile Applications
+* 🤖 AI Tools
+* 🌐 Web Applications
+* ⚡ Automation Solutions
+* 🛠 Developer Tools
+
+## 🎯 Our Mission
+
+Build products that people enjoy using—software that is fast, reliable, and thoughtfully designed.
+
+## 🌱 Current Focus
+
+* Android Apps
+* AI-Powered Utilities
+* Productivity Tools
+* Open Source Projects
+
+## 📂 Featured Projects
+
+> Coming soon...
+
+## 🌐 Website
+
+Coming soon...
+
+---
+
+**Orivox Labs**
+*Build. Ship. Improve.*
